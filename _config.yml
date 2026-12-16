@@ -23,6 +23,7 @@ exclude:
   - graph-theory/reconstruction-conjecture/
   - CLAUDE.md
   - LICENSE
+  - LICENSE-APACHE
   - Gemfile
   - Gemfile.lock
   - "*.lean"
