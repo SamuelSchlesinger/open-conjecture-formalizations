@@ -74,3 +74,10 @@ formalizations, conjecture transcriptions, documentation, site design, CI
 infrastructure, and repository framework have been produced through human–AI
 collaboration. All formal proofs are machine-checked by Lean regardless of how
 they were authored.
+
+## License
+
+Unless otherwise noted, you may use this project under either the
+[MIT License](https://github.com/SamuelSchlesinger/open-conjecture-formalizations/blob/main/LICENSE)
+or the [Apache License, Version 2.0](https://github.com/SamuelSchlesinger/open-conjecture-formalizations/blob/main/LICENSE-APACHE),
+at your option. Git submodules retain their own licenses.
